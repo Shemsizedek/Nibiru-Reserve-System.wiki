@@ -23,4 +23,3 @@ Computer Money Magic: The Nibiru Pool Trading Facility
 Most Recent Trading History
 Trading Report Archives: (8 years, random order)
 Robotic Forex Trading Strategies
-Con
